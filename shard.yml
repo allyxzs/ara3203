@@ -1,0 +1,10 @@
+name: ara3203
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Carpentry Technique Coach — builds a timed step-by-step session plan for carpentry practice, with rest blocks (ARA 3203, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3203:
+    main: src/main.cr
